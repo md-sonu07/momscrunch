@@ -1,16 +1,24 @@
-# React + Vite
+# MomScrunch — Traditional Thekua & Achar E-Commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+E-commerce storefront for authentic homemade Bihari **thekua** and **achar**, featuring a responsive catalog, cart & order flow, user profile panel, and an interactive **Leaflet** store locator.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-momscrunch.vercel.app-D97706?style=for-the-badge)](https://momscrunch.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **Storefront & Product Catalog** — Dedicated sections for traditional snacks and pickles.
+- **Cart, Wishlist & Orders** — Full shopping workflow powered by Redux Toolkit.
+- **Interactive Store Locator** — Map-based nearby store discovery using Leaflet.
+- **Dark & Light Themes** — Responsive UI with Tailwind CSS v4.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React 19, Vite, Tailwind CSS v4, Redux Toolkit, React Router, Axios, Leaflet, React Hot Toast
+- **Backend repo:** [md-sonu07/api-momscrunch](https://github.com/md-sonu07/api-momscrunch) (Django)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 Run Locally
+
+```bash
+npm install
+npm run dev
+```
